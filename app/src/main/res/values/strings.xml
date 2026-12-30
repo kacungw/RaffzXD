@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IRONFALL</string>
+    <string name="splash_title">IRONFALL</string>
+    <string name="splash_tagline">Bertahan sampai yang terakhir berdiri</string>
+    <string name="splash_loading">Memuat aset...</string>
+</resources>
